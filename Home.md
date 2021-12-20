@@ -1,5 +1,6 @@
 # Welcome to the tech-team wiki!
 
+# Projects
 
 # Tools
 Trello:
@@ -16,7 +17,11 @@ Figma:
 
 
 ## ELEVATE
-### Application Server /Deployment
+
+Repos:
+[Client Repo](https://github.com/excelerate-america/elevate-client-next)
+
+### Application Server / Deployment
 
 #### Google Cloud Platform
 [GCP (Elevate)](https://console.cloud.google.com/home/dashboard?project=elevate-ea-app)
